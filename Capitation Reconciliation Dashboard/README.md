@@ -75,4 +75,4 @@ Power BI, DAX, Excel
 |---|---|
 | `Capitation Reconciliation Dashboard.pbix` | Power BI report |
 | `Synthetic_Capitation_Sample.xlsx` | Source data |
-| `dashboard.png` | Report screenshot |
+| `Cap_Recon_Dashboard_Screen_Print.png` | Report screenshot |
