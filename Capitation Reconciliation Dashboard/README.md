@@ -14,7 +14,7 @@ A Power BI dashboard that compares expected and paid capitation across provider 
 4. Set `SourceFilePath` to the full path of the Excel file on your computer, without quotation marks.
 5. Select **OK**, then **Apply changes** or **Refresh**.
 
-![Dashboard screenshot](dashboard.png)
+![Dashboard screenshot](Cap_Recon_Dashboard_Screen_Print.png)
 
 ## Questions it answers
 
